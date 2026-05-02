@@ -1,0 +1,11 @@
+{
+  "name": "task-nexus",
+  "version": "1.0.0",
+  "description": "Collaborative, real-time project manager with AI task estimation.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "P1Piyush",
+  "license": "MIT"
+}
